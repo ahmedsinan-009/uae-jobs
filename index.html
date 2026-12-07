@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UAE Jobs Today</title>
+<style>
+:root{color-scheme:light;--bg:#F2F7FF;--surface:#fff;--fg:#0B1F3F;--muted:#51617E;--line:#D3E2F8;--primary:#1463F3;--dark:#0B3FA8;--soft:#E4EEFF;--warn:#FFF0DF;--warnfg:#9A4E00;--ok:#DDF7EA;--okfg:#0E6B45;--bad:#FFE6E6;--badfg:#A02020}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+header{background:linear-gradient(135deg,#0B3FA8,#1463F3 60%,#2BB3F3);color:#fff;padding:26px 0 22px}
+h1{margin:0 0 6px;font-size:clamp(26px,5vw,38px);line-height:1.1}
+header p{margin:0;color:#E6EFFF}
+main{padding:20px 0 48px;display:flex;flex-direction:column;gap:14px}
+.status{border-radius:10px;padding:10px 14px;font-size:14px}
+.status.ok{background:var(--ok);color:var(--okfg)}.status.bad{background:var(--bad);color:var(--badfg)}.status.warn{background:var(--warn);color:var(--warnfg)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.f{display:flex;flex-direction:column;gap:3px;flex:1 1 150px;min-width:0}
+.f label{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
+select,input{font:inherit;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--fg);width:100%}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:inherit;font-size:13px;padding:7px 13px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:#fff}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.job.new{border-left:4px solid var(--primary)}
+.top{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.top h2{margin:0;font-size:17px;overflow-wrap:anywhere}.co{color:var(--muted);font-size:13px}
+.score{flex:none;text-align:center;border-radius:10px;padding:6px 10px;min-width:64px;font-weight:700;font-size:20px;line-height:1.1}
+.score small{display:block;font-weight:600;font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+.s-ex{background:var(--ok);color:var(--okfg)}.s-gd{background:var(--soft);color:var(--dark)}.s-ps{background:var(--warn);color:var(--warnfg)}.s-lo{background:#EEF1F6;color:#4A5875}
+.meta{display:flex;gap:6px;flex-wrap:wrap}.pill{font-size:12px;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--dark)}
+.pill.g{background:var(--ok);color:var(--okfg)}.pill.n{background:var(--primary);color:#fff}
+.desc{margin:0;font-size:14px;color:var(--fg);overflow-wrap:anywhere}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:600;font-size:14px;padding:8px 14px;border-radius:8px;border:1px solid var(--primary);background:var(--primary);color:#fff;text-decoration:none;cursor:pointer}
+.btn.ghost{background:var(--soft);color:var(--dark);border-color:var(--soft)}
+.mini{font-size:12px;color:var(--muted)}
+.empty{padding:26px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}
+:focus-visible{outline:3px solid #2BB3F3;outline-offset:2px}
+</style></head><body>
+<header><div class="wrap"><h1>UAE Jobs Today</h1><p>Accounting jobs fetched every morning at 8:00 AM Dubai time, scored against your CV.</p></div></header>
+<main class="wrap">
+  <div id="status" class="status warn" role="status">Loading jobs...</div>
+  <div class="chips" id="wins" role="group" aria-label="Posting window"></div>
+  <div class="bar">
+    <div class="f"><label for="q">Title or company</label><input id="q" type="text"></div>
+    <div class="f"><label for="city">City</label><select id="city"><option value="">All</option></select></div>
+    <div class="f"><label for="min">Minimum score</label><select id="min"><option value="0">Any</option><option value="45">45+ Possible</option><option value="65" selected>65+ Good</option><option value="80">80+ Excellent</option></select></div>
+    <div class="f"><label for="sort">Sort by</label><select id="sort"><option value="date">Newest first</option><option value="score">Best match</option></select></div>
+    <div class="f"><label for="only">Show</label><select id="only"><option value="">All jobs</option><option value="new">New today only</option><option value="sal">With salary only</option></select></div>
+  </div>
+  <div class="mini" id="count"></div>
+  <div id="list" style="display:flex;flex-direction:column;gap:12px"></div>
+</main>
+<script>
+var D=null,win="1",$=function(i){return document.getElementById(i)};
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function today(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Dubai"})}
+function dd(d){return Math.round((Date.parse(today()+"T00:00:00Z")-Date.parse(d+"T00:00:00Z"))/864e5)}
+function cls(c){return c==="Excellent Match"?"s-ex":c==="Good Match"?"s-gd":c==="Possible Match"?"s-ps":"s-lo"}
+function label(j){if(!j.posted)return "Date not available";var d=dd(j.posted);return "Updated "+(d<=0?"today":d===1?"yesterday":d+" days ago")+" ("+j.posted+")"}
+function safeUrl(u){return /^https:\/\//.test(u)?u:""}
+var WINS=[["1","24 hours"],["3","3 days"],["7","7 days"],["30","30 days"],["all","All"]];
+function render(){
+  if(!D)return;
+  $("wins").innerHTML=WINS.map(function(w){return '<button class="chip" type="button" data-w="'+w[0]+'" aria-pressed="'+(win===w[0])+'">'+w[1]+'</button>'}).join("");
+  var q=$("q").value.toLowerCase(),c=$("city").value,m=Number($("min").value),o=$("only").value;
+  var l=D.jobs.filter(function(j){
+    if(win!=="all"&&!(j.posted&&dd(j.posted)<=Number(win)))return false;
+    if(q&&(j.title+" "+j.company).toLowerCase().indexOf(q)<0)return false;
+    if(c&&j.city!==c)return false;if(j.score<m)return false;
+    if(o==="new"&&!j.isNew)return false;if(o==="sal"&&!j.salary)return false;return true});
+  l.sort($("sort").value==="score"?function(a,b){return b.score-a.score}:function(a,b){return String(b.posted||"").localeCompare(String(a.posted||""))||b.score-a.score});
+  $("count").textContent=l.length+" of "+D.jobs.length+" jobs shown";
+  $("list").innerHTML=l.length?l.map(function(j){var u=safeUrl(j.url);
+    return '<article class="job'+(j.isNew?" new":"")+'"><div class="top"><div><h2>'+esc(j.title)+'</h2><div class="co">'+esc(j.company||"Company not stated")+' · '+esc(j.location||"Location not stated")+'</div></div><div class="score '+cls(j.category)+'">'+j.score+'<small>'+esc(j.category.replace(" Match",""))+'</small></div></div>'+
+    '<div class="meta"><span class="pill">'+esc(label(j))+'</span>'+(j.isNew?'<span class="pill n">New today</span>':'')+(j.salary?'<span class="pill g">'+esc(j.salary)+'</span>':'')+(j.type?'<span class="pill">'+esc(j.type)+'</span>':'')+(j.agency?'<span class="pill">Agency</span>':'')+'<span class="pill">Fetched from Jooble · '+esc(j.source)+'</span></div>'+
+    '<p class="desc">'+esc(j.desc)+'</p><p class="mini">'+esc(j.reasons.slice(0,4).join(". "))+'.'+(j.matched.length?' Matches: '+esc(j.matched.slice(0,6).join(", "))+'.':'')+'</p>'+
+    '<div class="acts">'+(u?'<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">Open and apply</a>':'')+'<button class="btn ghost" type="button" data-copy="'+esc(j.id)+'">Copy details</button></div></article>'}).join(""):'<div class="empty">No jobs match these filters. Try 30 days or lower the minimum score.</div>'}
+function status(){var p=D.providers[0],e=D.email,u=new Date(D.updated).toLocaleString("en-GB",{timeZone:"Asia/Dubai",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  var s=$("status");s.className="status "+(p.ok&&!p.error?"ok":p.ok?"warn":"bad");
+  s.textContent="Last checked "+u+" (Dubai). Jooble: "+(p.ok?"working":"unavailable")+(p.error?" - "+p.error:"")+". "+D.newToday+" new jobs today. Email: "+(e.reason||"not configured")+"."}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-w]");if(b){win=b.getAttribute("data-w");render();return}
+  var c=e.target.closest("[data-copy]");if(c){var j=D.jobs.filter(function(x){return x.id===c.getAttribute("data-copy")})[0];if(!j)return;
+    var t=j.title+"\n"+(j.company||"")+"\n"+(j.location||"")+"\n"+(j.salary||"")+"\n"+j.url+"\n\n"+j.desc;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent="Copied"},function(){c.textContent="Copy blocked"})}});
+["q","city","min","sort","only"].forEach(function(i){$(i).addEventListener("input",render)});
+fetch("jobs.json?"+Date.now()).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(function(d){D=d;
+  var cs={};d.jobs.forEach(function(j){if(j.city)cs[j.city]=1});$("city").innerHTML='<option value="">All</option>'+Object.keys(cs).map(function(c){return '<option>'+esc(c)+'</option>'}).join("");
+  status();render()}).catch(function(e){var s=$("status");s.className="status bad";s.textContent="Could not load jobs.json ("+e.message+"). Run the Daily UAE jobs workflow once from the Actions tab."});
+</script></body></html>
