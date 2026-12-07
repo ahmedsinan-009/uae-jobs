@@ -1,0 +1,18 @@
+{
+  "titles": [
+    "accountant",
+    "construction accountant",
+    "project accountant",
+    "vat accountant",
+    "tally accountant",
+    "accounts assistant",
+    "junior accountant",
+    "finance assistant"
+  ],
+  "locations": ["Sharjah", "Ajman", "Dubai", "Umm Al Quwain", "Abu Dhabi"],
+  "pagesPerQuery": 1,
+  "keepDays": 45,
+  "minScoreForEmail": 45,
+  "maxEmailJobs": 30,
+  "joobleBases": ["https://ae.jooble.org/api", "https://jooble.org/api"]
+}
