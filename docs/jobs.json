@@ -1,0 +1,20 @@
+{
+ "updated": "2026-12-07T05:41:49.435Z",
+ "today": "2026-12-07",
+ "providers": [
+  {
+   "name": "Jooble",
+   "ok": false,
+   "error": "https://jooble.org/api answered HTTP 403. Check the key and that it was issued for the UAE site (ae.jooble.org).",
+   "requests": 2,
+   "fetched": 0,
+   "at": "2026-12-07T05:41:49.244Z"
+  }
+ ],
+ "email": {
+  "sent": false,
+  "reason": "No new matching jobs today. No email sent."
+ },
+ "newToday": 0,
+ "jobs": []
+}
