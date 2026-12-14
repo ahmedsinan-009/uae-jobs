@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-13T05:53:38.690Z",
- "today": "2026-12-13",
+ "updated": "2026-12-14T05:36:28.966Z",
+ "today": "2026-12-14",
  "providers": [
   {
    "name": "Jooble",
    "ok": true,
    "error": "",
    "requests": 41,
-   "fetched": 1046,
-   "at": "2026-12-13T05:53:18.018Z",
+   "fetched": 1054,
+   "at": "2026-12-14T05:36:04.423Z",
    "base": "https://ae.jooble.org/api"
   }
  ],
  "email": {
   "sent": false,
-  "reason": "Email failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 46e09a7af769-8646fd675e8sm2948452a34.15 - gsmtp"
+  "reason": "Email failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 586e51a60fabf-4ff5b79c41dsm4458640fac.11 - gsmtp"
  },
- "newToday": 39,
+ "newToday": 48,
  "jobs": [
   {
    "id": "feb54cce9966",
@@ -48,6 +48,37 @@
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": 2
+  },
+  {
+   "id": "175fe598705f",
+   "title": "Accountant",
+   "company": "ARK Perfumes & Cosmetics Trading",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "getgulfjob.com",
+   "url": "https://ae.jooble.org/jdp/7954861317175242792",
+   "posted": "2026-12-13",
+   "desc": "...A Dubai perfumes and cosmetics trading company is looking for a reliable Accountant to handle daily bookkeeping, sales and purchase invoices, and routine financial transactions. The company welcomes freshers with accounting experience in their home country as well as...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 97,
+   "category": "Excellent Match",
+   "matched": [
+    "Billing and invoicing",
+    "Purchase and supplier coordination"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Asks for 0+ years. You have about 2 years",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": 0
   },
   {
    "id": "2f46fef981e4",
@@ -119,7 +150,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-3859465980528652700",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...We are looking for an experienced Accountant with a strong background in the Joinery / Wood / Furniture industry to manage day-to-day accounting operations and financial records. Key Responsibilities Handle daily accounting transactions AP/AR invoicing payments...",
    "agency": true,
    "firstSeen": "2026-12-07",
@@ -130,6 +161,38 @@
     "Accounts payable",
     "Accounts receivable",
     "Billing and invoicing"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "3 of 3 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "80884c817e58",
+   "title": "Xero Accountant | UAE VAT & Multi-Company Close",
+   "company": "Missanglobal",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "jobleads.com",
+   "url": "https://ae.jooble.org/jdp/6131312743146643825",
+   "posted": "2026-12-13",
+   "desc": "...delivered IT services to UAE organisations since 2004, is seeking an accountant to maintain accurate books for several group companies using... ...reconciliations, monthly close, intercompany balances, UAE VAT returns and support for Corporate Tax requirements. You will...",
+   "agency": false,
+   "firstSeen": "2026-12-09",
+   "isNew": false,
+   "score": 94,
+   "category": "Excellent Match",
+   "matched": [
+    "UAE VAT",
+    "Bank reconciliation",
+    "Corporate tax"
    ],
    "missing": [],
    "reasons": [
@@ -228,38 +291,6 @@
    "reasons": [
     "Job title matches your main titles",
     "1 of 1 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Sharjah is one of your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "80884c817e58",
-   "title": "Xero Accountant | UAE VAT & Multi-Company Close",
-   "company": "Missanglobal",
-   "location": "Sharjah",
-   "city": "Sharjah",
-   "salary": "",
-   "type": "",
-   "source": "jobleads.com",
-   "url": "https://ae.jooble.org/jdp/6131312743146643825",
-   "posted": "2026-12-08",
-   "desc": "...delivered IT services to UAE organisations since 2004, is seeking an accountant to maintain accurate books for several group companies using... ...reconciliations, monthly close, intercompany balances, UAE VAT returns and support for Corporate Tax requirements. You will...",
-   "agency": false,
-   "firstSeen": "2026-12-09",
-   "isNew": false,
-   "score": 94,
-   "category": "Excellent Match",
-   "matched": [
-    "UAE VAT",
-    "Bank reconciliation",
-    "Corporate tax"
-   ],
-   "missing": [],
-   "reasons": [
-    "Job title matches your main titles",
-    "3 of 3 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
@@ -524,7 +555,7 @@
    "desc": "...Tarrad Development LLC is seeking an experienced Project Accountant to join its construction team in Dubai. This role is ideal for professionals with a strong background in construction project accounting who can effectively manage financial activities across project...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 91,
    "category": "Excellent Match",
    "matched": [
@@ -705,6 +736,36 @@
    "desc": "...We are seeking a skilled and proactive Accountant. The ideal candidate, will be responsible to oversee general accounting operations by controlling and verifying the financial transactions. The accountant responsibilities include reconciling account balances, bank statements...",
    "agency": false,
    "firstSeen": "2026-12-13",
+   "isNew": false,
+   "score": 91,
+   "category": "Excellent Match",
+   "matched": [
+    "Bank reconciliation"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "807c28d1e6e6",
+   "title": "Accountant",
+   "company": "Falcons GT Motors Fzco",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3022902799910780120",
+   "posted": "2026-12-09",
+   "desc": "...We are looking for an experienced detail-oriented Accountant to perform and coordinate accounting duties, oversee general accounting operations by controlling and verifying our financial transactions, preparing tax returns, performing account reconciliations, maintaining...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
    "isNew": true,
    "score": 91,
    "category": "Excellent Match",
@@ -715,6 +776,69 @@
    "reasons": [
     "Job title matches your main titles",
     "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "86091a4100fa",
+   "title": "Accountant",
+   "company": "Magic Music Events Managment",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/4894911220683188454",
+   "posted": "2026-12-09",
+   "desc": "... Accountant duties include:Preparing monthly and annual accountsCorporate document maintenanceProjecting cost calculationsLiaising with auditorsProcessing employee expensesCosting for projectsData gatheringReceiving and storing invoicesUsing digital systems to keep records...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 91,
+   "category": "Excellent Match",
+   "matched": [
+    "Billing and invoicing",
+    "Audit support"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "c92c67499ff4",
+   "title": "Cost Accountant",
+   "company": "Conares",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/1274211632433999591",
+   "posted": "2026-12-09",
+   "desc": "...capacity utilisation Prepare monthly costing reports, MIS and product-wise profitability statements What you need Costing Accounting Excel Reconciliation MIS reporting Financial reporting Good to have SAP SAP HANA Variance analysis...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 91,
+   "category": "Excellent Match",
+   "matched": [
+    "Excel",
+    "Bank reconciliation",
+    "SAP"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "3 of 3 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
@@ -1308,6 +1432,39 @@
    "minYears": null
   },
   {
+   "id": "3e36c5531ac2",
+   "title": "Income Auditor & Accounts Receivable",
+   "company": "AccorHotel",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-6407638993349129336",
+   "posted": "2026-12-10",
+   "desc": "...Produce the daily revenue report, reconcile all revenues against cash banked, and accounts receivable movements for each day. Revenue verifications, adjustments and report preparation. To spot check periodically internal purchase orders for F&B items against their appropriate...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 88,
+   "category": "Excellent Match",
+   "matched": [
+    "Bank reconciliation",
+    "Accounts receivable",
+    "Purchase and supplier coordination",
+    "Audit support"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is a related accounting role",
+    "4 of 4 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "4a77b0a765a2",
    "title": "Accounting Assistant Professor - Research-Led Teaching",
    "company": "Sharjah International",
@@ -1410,7 +1567,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-4805909936574813867",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Be part of a dynamic UAE organization delivering innovative construction and modular building solutions. As an Accountant you will manage multi-entity financial operations contribute to project performance and work with advanced ERP systems in a fast-paced collaborative...",
    "agency": true,
    "firstSeen": "2026-12-07",
@@ -1440,7 +1597,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/6947698800118811872",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...We are seeking a detail-oriented and proactive Junior Accountant to join a growing finance team. The ideal candidate will have hands-on experience in general accounting month-end closing and exposure to sales and receivables processes. This role requires accuracy reliability...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -1470,7 +1627,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-2714182510294700474",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "**About the role:** **Job Title:** Junior Accountant **Location:** Abu Dhabi UAE **Department:** Finance & Accounts... ...process journal entries accruals and adjustments. * Assist with VAT- related documentation and compliance requirements. * Coordinate...",
    "agency": false,
    "firstSeen": "2026-12-10",
@@ -1492,6 +1649,69 @@
    "minYears": null
   },
   {
+   "id": "63e5426f0e6f",
+   "title": "Junior Accountant",
+   "company": "DESIGNSMITH BUILD CONTRACTING LLC",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "drjobs.ae",
+   "url": "https://ae.jooble.org/jdp/-1886443152999661010",
+   "posted": "2026-12-13",
+   "desc": "**Junior Accountant (Construction / Landscaping)** **Job Summary:** We are looking for a detail-oriented Junior Accountant with experience... ...financial reports schedules and statements. * Assist with VAT calculations documentation and filing requirements in...",
+   "agency": false,
+   "firstSeen": "2026-12-13",
+   "isNew": false,
+   "score": 87,
+   "category": "Excellent Match",
+   "matched": [
+    "UAE VAT",
+    "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "cec8efc953d5",
+   "title": "Accountant",
+   "company": "Regal Investment Group",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "AED4000 - 5000 per month",
+   "type": "",
+   "source": "drjobs.ae",
+   "url": "https://ae.jooble.org/jdp/-772222089869355853",
+   "posted": "2026-12-13",
+   "desc": "...- 5000.00 (AED) per month Job description: Urgent Hiring Accountant (Construction Industry) **Location:** Abu Dhabi UAE **Industry... ...and equipment-related expenditures. * Prepare and maintain VAT records and assist with UAE Corporate Tax compliance. * Coordinate...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 87,
+   "category": "Excellent Match",
+   "matched": [
+    "UAE VAT",
+    "Construction or contracting",
+    "Corporate tax"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "3 of 3 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "3a8f110b78ee",
    "title": "Freelance Accountant",
    "company": "PCI CORE PROPERTIES CONTRACTING GENERAL MAINTENANCE L.L.C",
@@ -1505,43 +1725,12 @@
    "desc": "Freelance Accountant Real Estate **Location:** Abu Dhabi United Arab Emirates **Employment Type:** Freelance / Part-time **Work Arrangement... ...financial reports and management summaries. * Support UAE VAT compliance and corporate tax-related activities. * Assist...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 87,
    "category": "Excellent Match",
    "matched": [
     "UAE VAT",
     "Corporate tax"
-   ],
-   "missing": [],
-   "reasons": [
-    "Job title matches your main titles",
-    "2 of 2 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Abu Dhabi is outside your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "63e5426f0e6f",
-   "title": "Junior Accountant",
-   "company": "DESIGNSMITH BUILD CONTRACTING LLC",
-   "location": "Abu Dhabi",
-   "city": "Abu Dhabi",
-   "salary": "",
-   "type": "",
-   "source": "drjobs.ae",
-   "url": "https://ae.jooble.org/jdp/-1886443152999661010",
-   "posted": "2026-12-12",
-   "desc": "**Junior Accountant (Construction / Landscaping)** **Job Summary:** We are looking for a detail-oriented Junior Accountant with experience... ...financial reports schedules and statements. * Assist with VAT calculations documentation and filing requirements in...",
-   "agency": false,
-   "firstSeen": "2026-12-13",
-   "isNew": true,
-   "score": 87,
-   "category": "Excellent Match",
-   "matched": [
-    "UAE VAT",
-    "Construction or contracting"
    ],
    "missing": [],
    "reasons": [
@@ -1666,6 +1855,67 @@
    "category": "Excellent Match",
    "matched": [
     "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "15e62a5205ca",
+   "title": "Accountant (Tabeer Tourism LLC)",
+   "company": "Tabeer Tourism",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "AED5000 - 8000 per month",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3680490873844541409",
+   "posted": "2026-12-10",
+   "desc": "...The role covers routine transactions, accounts payable and receivable, reconciliations, reporting and financial documentation. Applicants should have two to four years of accounting experience, preferably in the UAE, and a bachelor’s degree in Accounting, Finance, Commerce...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 87,
+   "category": "Excellent Match",
+   "matched": [
+    "Bank reconciliation",
+    "Accounts payable"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "8795034fbae4",
+   "title": "Accountant & Cashier",
+   "company": "Crown International",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/7033908953974416148",
+   "posted": "2026-12-09",
+   "desc": "...should currently be in the UAE and be ready to join immediately. What you'll do Maintain financial records and process routine accounting transactions accurately Handle cash, billing and customer payments, and prepare invoices when required Keep transaction...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 87,
+   "category": "Excellent Match",
+   "matched": [
+    "Billing and invoicing"
    ],
    "missing": [],
    "reasons": [
@@ -1867,6 +2117,43 @@
    "minYears": null
   },
   {
+   "id": "34634e4f62cf",
+   "title": "Accountant - Outsourced Accounting & Bookkeeping",
+   "company": "ACOUP",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/7758589944128559766",
+   "posted": "2026-12-09",
+   "desc": "...successful candidate will be responsible for managing day-to-day accounting activities, maintaining financial records and supporting the... ...Reconciliation Accounts payable Month-end close Good to have Tally Zoho Books QuickBooks Excel Xero Financial...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 86,
+   "category": "Excellent Match",
+   "matched": [
+    "Tally",
+    "Excel",
+    "Bank reconciliation",
+    "Accounts payable",
+    "Month-end closing",
+    "QuickBooks"
+   ],
+   "missing": [
+    "Zoho Books"
+   ],
+   "reasons": [
+    "Job title matches your main titles",
+    "6 of 7 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "1b36ec6e7faa",
    "title": "Accounts Executive",
    "company": "Reliance Consultancy LLC",
@@ -1969,7 +2256,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-4639209705987222580",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Senior Accountant Job post summary Job description: Position Overview: The Senior Accountant will be responsible for overseeing and executing accurate nancial reporting project-based accounting and compliance with VAT and regulatory standards....",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -1983,6 +2270,38 @@
    "reasons": [
     "Job title matches your main titles, but it is a senior-level title",
     "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "48b95ec7a7f6",
+   "title": "Senior Accountant Payable",
+   "company": "XAD Technologies",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "AED5000 - 6000 per month",
+   "type": "",
+   "source": "drjobs.ae",
+   "url": "https://ae.jooble.org/jdp/2124279121308545252",
+   "posted": "2026-12-13",
+   "desc": "...Position Summary The Senior Accountant Accounts Payable is responsible for managing the end-to-end accounts payable function ensuring timely and accurate processing of supplier invoices maintaining strong financial controls and supporting the organizations financial...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 83,
+   "category": "Excellent Match",
+   "matched": [
+    "Accounts payable",
+    "Billing and invoicing",
+    "Purchase and supplier coordination"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles, but it is a senior-level title",
+    "3 of 3 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
@@ -2153,11 +2472,11 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-4717873206372584089",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "Accountant/ Assistant Accountant/ HR Executive/ Receptionist Industry: Facility Management Location: Ajman/ Sharjah Job type: Full Time Salary:Dirhams Experience:12 years Freshers are welcome Nationality: Any Visa type: Visit visa or Cancel Visa...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 82,
    "category": "Excellent Match",
    "matched": [],
@@ -2290,6 +2609,37 @@
     "3 of 4 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "d0679e77fb1a",
+   "title": "Accounts Payable",
+   "company": "AccorHotel",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3270176320001972508",
+   "posted": "2026-12-10",
+   "desc": "...We're looking for a detail-oriented and analytical ** Accounts Payable professional** to join our finance team in Abu Dhabi, United Arab Emirates. In this role, you'll be the backbone of our supplier payment operations, ensuring accuracy, efficiency, and strong financial...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 81,
+   "category": "Excellent Match",
+   "matched": [
+    "Accounts payable",
+    "Purchase and supplier coordination"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is a related accounting role",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -2473,7 +2823,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/5722410261330292479",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...documentation and sales contracts. * Coordinate between departments and oversee staff schedules and attendance. * **Financial & Accounting: ** * Manage day-to-day financial transactions cash flow petty cash and bank reconciliations. * Prepare issue and track...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -2505,7 +2855,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-6452387240891696873",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "Job Title: Accounts and Logistics Manager Job Summary: Responsible for managing company accounting activities and logistics operations to ensure accurate financial records and efficient movement of goods. * Handle day-to-day accounts: bookkeeping invoicing VAT...",
    "agency": false,
    "firstSeen": "2026-12-10",
@@ -2536,7 +2886,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/8035041959324977505",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...several branches across Sharjah. We are looking for an experienced Accounts Manager to lead finance across all our branches and build strong... ...* Experience in the UAE preferred including knowledge of VAT How to Apply Apply through Indeed or send your CV to Please...",
    "agency": false,
    "firstSeen": "2026-12-11",
@@ -2566,7 +2916,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-715105002188232651",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...and risk mitigation strategies. Manage relationships with external auditors banks and regulatory bodies. Mentor and develop finance team members to enhance performance and capability. Requirements Were looking for an experienced Finance Manager (CA) to lead...",
    "agency": false,
    "firstSeen": "2026-12-11",
@@ -2643,6 +2993,36 @@
     "1 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "cd6cc1a933d3",
+   "title": "Senior Accountant",
+   "company": "Autobahn UAE",
+   "location": "Umm al-Quwain",
+   "city": "Umm Al Quwain",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3748000104127284593",
+   "posted": "2026-12-10",
+   "desc": "...The position is suited to an accounting professional with previous UAE work experience and a sound understanding of financial records, reporting, and reconciliation. The selected candidate will manage routine accounting activities, prepare financial information, and help...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 80,
+   "category": "Excellent Match",
+   "matched": [
+    "Bank reconciliation"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Umm Al Quwain is about 45 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -2734,6 +3114,38 @@
     "1 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "2d6561832e01",
+   "title": "Senior Accountant",
+   "company": "Wonder Aesthetics",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/2479724826113169620",
+   "posted": "2026-12-09",
+   "desc": "...the General Manager and takes responsibility for the company’s accounting operations while supporting business decisions and daily operational... ..., bank reconciliations and cash-flow monitoring Ensure VAT and Corporate Tax compliance and timely UAE regulatory filings...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 80,
+   "category": "Excellent Match",
+   "matched": [
+    "UAE VAT",
+    "Bank reconciliation",
+    "Corporate tax"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles, but it is a senior-level title",
+    "3 of 3 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -3178,6 +3590,39 @@
    "minYears": null
   },
   {
+   "id": "00abe926826b",
+   "title": "Junior Accountant",
+   "company": "Asico",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/4594614778016866790",
+   "posted": "2026-12-11",
+   "desc": "...The ideal candidate should have a good understanding of accounting principles, strong organizational skills and practical experience with ERP systems, preferably Odoo. What you'll do Record daily accounting transactions in Odoo, including supplier invoices, payments...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 79,
+   "category": "Good Match",
+   "matched": [
+    "Billing and invoicing",
+    "Purchase and supplier coordination"
+   ],
+   "missing": [
+    "Odoo"
+   ],
+   "reasons": [
+    "Job title matches your main titles",
+    "2 of 3 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "115f18b891b0",
    "title": "Junior Accountant",
    "company": "Green China Arab",
@@ -3584,7 +4029,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/4772984822956917631",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "Job Description Leading Group is looking for motivated and enthusiastic Civil Diploma graduates to join its team in Dubai. Fresh graduates who are interested in starting their careers in the construction and civil engineering industry are encouraged to apply. Key...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -3703,6 +4148,36 @@
    "minYears": 5
   },
   {
+   "id": "fed60e62b5be",
+   "title": "Account Manager",
+   "company": "Sinopack Search",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "getgulfjob.com",
+   "url": "https://ae.jooble.org/jdp/4900988633282338702",
+   "posted": "2026-12-13",
+   "desc": "...As Account Manager, you will be responsible for identifying and securing new interior fit-out opportunities while managing an existing portfolio of clients. You'll be one of the key points of contact throughout the pre-construction process, coordinating internally with...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 77,
+   "category": "Good Match",
+   "matched": [
+    "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "2092835fad8f",
    "title": "Accounting Clerk",
    "company": "Marriott",
@@ -3716,11 +4191,41 @@
    "desc": "...Record, store, access, and/or analyze computerized financial information. Maintain accurate electronic spreadsheets for financial and accounting data. Classify, code, and summarize numerical and financial data to compile and keep financial records, using journals, ledgers,...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 77,
    "category": "Good Match",
    "matched": [
     "Journal and ledger entries"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "5afddc9ecf5f",
+   "title": "Operations Trainee - Finance",
+   "company": "Hyatt",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-7894198515815595537",
+   "posted": "2026-12-11",
+   "desc": "...looking for an enthusiastic and motivated Operations Trainee – Finance to join our Finance team. This role is designed for individuals... ...Finance team in daily accounting and administrative activities Assist with invoice processing, filing, and maintaining financial...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 77,
+   "category": "Good Match",
+   "matched": [
+    "Billing and invoicing"
    ],
    "missing": [],
    "reasons": [
@@ -3869,7 +4374,7 @@
    "desc": "...The Global Account Director, Commercial - Construction & Data Centre is responsible for developing, managing, and growing DSV's global construction and data centre customers across all DSV divisions and products. What you'll do Develop, maintain, and execute comprehensive...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 77,
    "category": "Good Match",
    "matched": [
@@ -4175,7 +4680,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/382182855917315946",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "Urgent Hiring For Account Assistant Accounts Assistant Job Description We are looking for a detail-oriented and organized Accounts Assistant to support the finance and accounting department with daily financial and administrative tasks. The ideal candidate should...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -4203,7 +4708,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-8227132656659948692",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Job Summary We are seeking a proactive and detail-oriented Accountant to oversee day-to-day financial operations and ensure full... ...Prepare monthly management reports and financial analysis Manage VAT filing and ensure compliance with local tax regulations...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -4663,32 +5168,32 @@
    "minYears": null
   },
   {
-   "id": "082db1276ce8",
+   "id": "6530bf4b6369",
    "title": "Accountant",
-   "company": "Woodlem Education",
-   "location": "Ajman",
-   "city": "Ajman",
+   "company": "Capix Freight LLC",
+   "location": "Dubai",
+   "city": "Dubai",
    "salary": "",
    "type": "",
    "source": "getgulfjob.com",
-   "url": "https://ae.jooble.org/jdp/947844044942111549",
-   "posted": "2026-10-29",
-   "desc": "...Woodlem Education is currently seeking a qualified and experienced Accountant to join its team in Ajman, United Arab Emirates. This opportunity is ideal for accounting professionals who possess strong financial knowledge and are ready to contribute to the organization...",
+   "url": "https://ae.jooble.org/jdp/-6968069069454288705",
+   "posted": "2026-12-13",
+   "desc": "...Capix Freight L.L.C. is looking for an experienced Accountant to join our team immediately. Requirements: 3–5 years of relevant accounting experience in the UAE Mandatory experience in Logistics & Freight Forwarding Bachelor’s degree in Accounting, Finance, or...",
    "agency": false,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 76,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 75,
    "category": "Good Match",
    "matched": [],
    "missing": [],
    "reasons": [
     "Job title matches your main titles",
     "The job lists no specific skills",
-    "Experience is not stated",
-    "Ajman is one of your selected cities",
+    "Asks for 3+ years. You are close at about 2 years",
+    "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
-   "minYears": null
+   "minYears": 3
   },
   {
    "id": "25bb0f8e9215",
@@ -4877,6 +5382,38 @@
    "minYears": 0
   },
   {
+   "id": "c9666f415799",
+   "title": "Accountant (HYK Steel Construction Contracting LLC)",
+   "company": "HYK Steel Construction Contracting",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-1898618772845055784",
+   "posted": "2026-12-12",
+   "desc": "...This full-time position suits an accounting professional with UAE experience who can manage financial operations within the construction or steel contracting industry. The accountant oversees daily accounting activities, prepares financial reports, handles payroll and...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 74,
+   "category": "Good Match",
+   "matched": [
+    "Construction or contracting"
+   ],
+   "missing": [
+    "Payroll and WPS"
+   ],
+   "reasons": [
+    "Job title matches your main titles",
+    "1 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "c793e0842ed9",
    "title": "Strategic Payables Manager - Telecom & VAT Compliance",
    "company": "Xad Technologies LLC",
@@ -4974,6 +5511,90 @@
    "minYears": null
   },
   {
+   "id": "439ff4e2fd5a",
+   "title": "Accountant",
+   "company": "Arab Gulf Education LLC",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "getgulfjob.com",
+   "url": "https://ae.jooble.org/jdp/-6389833218608282255",
+   "posted": "2026-12-14",
+   "desc": "...Education LLC, a leading distributor of educational books across the UAE, is expanding its finance team and is looking for a dedicated Accountant to join its Dubai office. This is an excellent opportunity for professionals with UAE accounting experience who are passionate...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "48a464db9bc4",
+   "title": "Accountant",
+   "company": "La Loge",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "getgulfjob.com",
+   "url": "https://ae.jooble.org/jdp/8657736603492899702",
+   "posted": "2026-12-14",
+   "desc": "...La Loge, a premium beauty salon group in Dubai, is urgently hiring an Accountant to join its finance team at the company’s head office in Jumeirah Lakes Towers (JLT). This opportunity is ideal for accounting professionals who are highly organized, detail-oriented, and...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "7bf9966144aa",
+   "title": "Assistant Accountant",
+   "company": "Countdown Media Production Services",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "getgulfjob.com",
+   "url": "https://ae.jooble.org/jdp/-1907563574870873531",
+   "posted": "2026-12-14",
+   "desc": "...Countdown Media Production Services is seeking a motivated and detail-oriented Assistant Accountant to join its finance team in Dubai. This opportunity is ideal for accounting professionals who are looking to grow their careers in a dynamic and fast-paced work environment...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "f3029242f315",
    "title": "Accountant",
    "company": "Core Metal",
@@ -4987,7 +5608,7 @@
    "desc": "...Core Metal is seeking a qualified and experienced Accountant to become part of its team in Umm Al Quwain, UAE. This is a permanent, in-person position for professionals with solid UAE accounting experience who are ready to contribute to the company’s financial operations...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 73,
    "category": "Good Match",
    "matched": [],
@@ -5099,7 +5720,7 @@
    "desc": "...Job Description Looking for an IT Business Analyst – Finance to work with Finance and Human Capital stakeholders, IT delivery teams, and external vendors. The role focuses on translating business needs into functional requirements and supporting improvements to finance...",
    "agency": true,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 73,
    "category": "Good Match",
    "matched": [
@@ -5111,6 +5732,76 @@
     "1 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "4511b77c3d26",
+   "title": "Oracle Fusion Finance Consultant in Real Estat/Construction domain",
+   "company": "Talent Arabia",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "AED14000 - 15000 per month",
+   "type": "",
+   "source": "pyjamahr.com",
+   "url": "https://ae.jooble.org/jdp/5518051313468093928",
+   "posted": "2026-12-11",
+   "desc": "...requirement for Oracle Fusion Finance Consultant in Real Estat/ Construction domain is required for one of our client in Sharjah Atleast... ...Oracle Fusion Financial modules, including:General Ledger (GL) Accounts Payable (AP)Accounts Receivable (AR)Fixed Assets (FA)Cash...",
+   "agency": true,
+   "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [
+    "Accounts payable",
+    "Accounts receivable",
+    "Construction or contracting",
+    "Journal and ledger entries"
+   ],
+   "missing": [
+    "Oracle"
+   ],
+   "reasons": [
+    "Job title is loosely related to accounting",
+    "4 of 5 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "48d4897e68a3",
+   "title": "Senior GL Accountant",
+   "company": "Asico",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-1651998510705542066",
+   "posted": "2026-12-11",
+   "desc": "...The Senior GL Accountant is responsible for maintaining the general ledger for the group companies on Odoo, managing the monthly and year... ...financial statements for each company. The role also covers UAE VAT returns, support for Corporate Tax filings, review of...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [
+    "UAE VAT",
+    "Corporate tax",
+    "Financial statements",
+    "Journal and ledger entries"
+   ],
+   "missing": [
+    "Odoo"
+   ],
+   "reasons": [
+    "Job title matches your main titles, but it is a senior-level title",
+    "4 of 5 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -5202,41 +5893,6 @@
    "minYears": null
   },
   {
-   "id": "4511b77c3d26",
-   "title": "Oracle Fusion Finance Consultant in Real Estat/Construction domain",
-   "company": "Talent Arabia",
-   "location": "Sharjah",
-   "city": "Sharjah",
-   "salary": "AED14000 - 15000 per month",
-   "type": "",
-   "source": "pyjamahr.com",
-   "url": "https://ae.jooble.org/jdp/5518051313468093928",
-   "posted": "2026-12-10",
-   "desc": "...requirement for Oracle Fusion Finance Consultant in Real Estat/ Construction domain is required for one of our client in Sharjah Atleast... ...Oracle Fusion Financial modules, including:General Ledger (GL) Accounts Payable (AP)Accounts Receivable (AR)Fixed Assets (FA)Cash...",
-   "agency": true,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 73,
-   "category": "Good Match",
-   "matched": [
-    "Accounts payable",
-    "Accounts receivable",
-    "Construction or contracting",
-    "Journal and ledger entries"
-   ],
-   "missing": [
-    "Oracle"
-   ],
-   "reasons": [
-    "Job title is loosely related to accounting",
-    "4 of 5 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Sharjah is one of your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
    "id": "104a20023cf1",
    "title": "Accountant",
    "company": "JSK & JYMMA Accounting Solutions",
@@ -5291,6 +5947,34 @@
     "2 of 2 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "492b283587e5",
+   "title": "Accounts Assistant",
+   "company": "Floorworld",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-28010350826994177",
+   "posted": "2026-12-09",
+   "desc": "...We are seeking a highly motivated and detail-oriented individual to join our team as an Accounts Assistant. This role will play a crucial part in our finance department's daily operations and provide support in various financial and administrative tasks. Good to have...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title matches your main titles",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -6614,7 +7298,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-6241527045115424933",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "... Accountant (General Accountant) Position Details Salary: AED 6000 per month Transport: Provided from common pickup... ...forecasts and variance analysis Ensure timely and accurate VAT filing in compliance with UAE Federal Tax Authority (FTA) requirements...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -6674,11 +7358,11 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/941744546874668480",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...to ensure smooth operation of all building systems. Assist in the design installation and modification of MEP systems during construction or renovation projects. Coordinate with suppliers and vendors for the procurement of parts and materials. Qualifications and...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 69,
    "category": "Good Match",
    "matched": [
@@ -6705,11 +7389,11 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-4495941628233485664",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...We offer you an Ocean of Possibilities . Join our family. We offer you an Ocean of Possibilities. Join our family. Junior Accountant Location: DMESS Abu Dhabi UAE Department: Finance Employment Type: Full-Time About Us Damen Shipyards Group established...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 69,
    "category": "Good Match",
    "matched": [],
@@ -6719,6 +7403,36 @@
     "The job lists no specific skills",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "4f4fa35eb4fe",
+   "title": "Front Desk Sales Coordination",
+   "company": "IdeaCrate Edutainment Company LLC",
+   "location": "Umm al-Quwain",
+   "city": "Umm Al Quwain",
+   "salary": "",
+   "type": "",
+   "source": "jobleads.com",
+   "url": "https://ae.jooble.org/jdp/-6984584083849941962",
+   "posted": "2026-12-13",
+   "desc": "...Quality/QC on any product specification checks, certificates, or compliance documents required by the customer. Work with Finance/ Accounts to confirm credit terms, generate proforma invoices, and follow up on payment milestones tied to dispatch. Front Desk & Visitor...",
+   "agency": false,
+   "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 69,
+   "category": "Good Match",
+   "matched": [
+    "Billing and invoicing"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Umm Al Quwain is about 45 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -6770,36 +7484,6 @@
    "category": "Good Match",
    "matched": [
     "Construction or contracting"
-   ],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting",
-    "1 of 1 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Umm Al Quwain is about 45 km from Sharjah",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "4f4fa35eb4fe",
-   "title": "Front Desk Sales Coordination",
-   "company": "IdeaCrate Edutainment Company LLC",
-   "location": "Umm al-Quwain",
-   "city": "Umm Al Quwain",
-   "salary": "",
-   "type": "",
-   "source": "jobleads.com",
-   "url": "https://ae.jooble.org/jdp/-6984584083849941962",
-   "posted": "2026-12-08",
-   "desc": "...Quality/QC on any product specification checks, certificates, or compliance documents required by the customer. Work with Finance/ Accounts to confirm credit terms, generate proforma invoices, and follow up on payment milestones tied to dispatch. Front Desk & Visitor...",
-   "agency": false,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 69,
-   "category": "Good Match",
-   "matched": [
-    "Billing and invoicing"
    ],
    "missing": [],
    "reasons": [
@@ -7253,6 +7937,39 @@
    "minYears": null
   },
   {
+   "id": "a1c68e2b05b3",
+   "title": "Revenue Monitoring Lead - Public Finance",
+   "company": "Talents Tide",
+   "location": "Ajman",
+   "city": "Ajman",
+   "salary": "",
+   "type": "",
+   "source": "jobleads.com",
+   "url": "https://ae.jooble.org/jdp/9093719630573160193",
+   "posted": "2026-12-13",
+   "desc": "...driving effective revenue collection and forecasting. Ideal candidates hold a relevant Bachelor's degree with at least six years of experience, and excel in leadership, budgeting, governance, and analytic reporting within a government finance context. #J-18808-Ljbffr...",
+   "agency": true,
+   "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 68,
+   "category": "Good Match",
+   "matched": [
+    "Excel",
+    "Debtors and collections"
+   ],
+   "missing": [
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "2 of 3 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "a7d1619d6e51",
    "title": "Certified Management Accountant",
    "company": "LIN SCAN",
@@ -7331,7 +8048,7 @@
    "desc": "...Bestax Chartered Accountants is a leading accounting, tax, and business consultancy firm in Dubai and Canada serving local and international... ...operations. Key Responsibilities: Manage and prepare VAT filings and corporate tax returns for a diverse clientele,...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 68,
    "category": "Good Match",
    "matched": [
@@ -7351,34 +8068,34 @@
    "minYears": null
   },
   {
-   "id": "a1c68e2b05b3",
-   "title": "Revenue Monitoring Lead - Public Finance",
-   "company": "Talents Tide",
-   "location": "Ajman",
-   "city": "Ajman",
+   "id": "8913781e88bd",
+   "title": "Chartered Accountant",
+   "company": "IPTEC General Trading",
+   "location": "Dubai",
+   "city": "Dubai",
    "salary": "",
    "type": "",
-   "source": "jobleads.com",
-   "url": "https://ae.jooble.org/jdp/9093719630573160193",
-   "posted": "2026-12-08",
-   "desc": "...driving effective revenue collection and forecasting. Ideal candidates hold a relevant Bachelor's degree with at least six years of experience, and excel in leadership, budgeting, governance, and analytic reporting within a government finance context. #J-18808-Ljbffr...",
-   "agency": true,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/6174213534032220788",
+   "posted": "2026-12-09",
+   "desc": "...budgeting, forecasting, and decision-making.Financial Reporting:Prepare accurate and timely financial statements in compliance with accounting principles and regulations.Ensure the integrity of financial data and provide explanations for any variances.UAE Tax Planning and...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
    "score": 68,
    "category": "Good Match",
    "matched": [
-    "Excel",
-    "Debtors and collections"
+    "Financial statements"
    ],
    "missing": [
+    "ACCA, CPA, CMA or CA",
     "Budgeting and forecasting"
    ],
    "reasons": [
-    "Job title is loosely related to accounting, but it is a senior-level title",
-    "2 of 3 skills or tools in the job are on your profile",
+    "Job title matches your main titles",
+    "1 of 3 skills or tools in the job are on your profile",
     "Experience is not stated",
-    "Ajman is one of your selected cities",
+    "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -7637,7 +8354,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/6288612014783136991",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "We are looking for a skilled and detail-oriented Senior Accountant to handle daily accounting activities maintain accurate financial records prepare financial reports and ensure compliance with company policies and UAE financial regulations. **Key Responsibilities**...",
    "agency": false,
    "firstSeen": "2026-12-09",
@@ -8524,7 +9241,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-1126051333265174557",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Services LLC is seeking a skilled detail-oriented and results-driven Accounting & Systems Executive (HR & Finance) with strong expertise in... ...forecasts. Ensure compliance with UAE accounting standards VAT regulations tax requirements and internal financial policies....",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -8734,7 +9451,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/3488475445364368700",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "We are looking for an experienced and responsible Accounting Manager to oversee the company's financial operations manage the accounting team ensure accurate financial reporting and maintain compliance with UAE financial regulations. **Key Responsibilities** * Manage...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -8762,7 +9479,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-1802111992558656487",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "**Position:** Senior Account Manager **Location:** Sharjah UAE **Employment Type:** Full-Time **Job Overview:** We are looking for an experienced and results-driven Senior Account Manager to manage key client relationships drive business growth and identify new...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -8790,7 +9507,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-5784418526319033518",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "**Company Description** Avyukta Intellicall established in 2008 is a technology solutions provider specializing in dialers hosted dialers IVRS CRM and VoIP solutions. The organization serves over 275 call center clients across 91 cities in 9 countries supporting diverse...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -8818,7 +9535,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/3002233540181211212",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...We are currently looking for Officer (Processor-Trade Finance) for our UAE operations Education: ~ Diploma / Bachelors Degree Professional / Technical Qualifications / Diplomas: Conversant with basic banking and trade finance terminologies Knowledge...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -8846,11 +9563,11 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-2286773765695136444",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Main Accountabilities: # You will be responsible to increase the revenue from the transactional clients by actively approaching and selling Veolia standard products and services. # Job Purpose To Proactively identify and sell Veolia products and services to the customers...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 62,
    "category": "Possible Match",
    "matched": [],
@@ -8874,11 +9591,11 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/-1099723903755230234",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...available methodologies (Calls E-Mails & Visits). Reconciliation of accounts understand customers disputes communicate internally with... ...us at Privacy Policy and Terms: Click on this link to read the Policy and Terms Required Experience: Junior IC...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 62,
    "category": "Possible Match",
    "matched": [
@@ -8905,11 +9622,11 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/659516276345382440",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...We are currently looking for Assistant Manager Financial Control for our UAE operations with the following Skill set and terms & conditions. Education: ~ Bachelors degree in finance Accounting Commerce or another related field Professional / Technical Qualifications...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 62,
    "category": "Possible Match",
    "matched": [],
@@ -9885,7 +10602,7 @@
    "desc": "...A company based in Dubai is seeking a dynamic and commercially focused Finance Lead to oversee its finance and accounting operations. This role is ideal for an experienced finance professional with strong leadership skills and hands-on expertise in financial management...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 59,
    "category": "Possible Match",
    "matched": [],
@@ -9895,6 +10612,36 @@
     "The job lists no specific skills",
     "Experience is not stated",
     "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "cf2b9089790d",
+   "title": "Cost Accountant",
+   "company": "XAD Technologies",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "AED9000 - 10000 per month",
+   "type": "",
+   "source": "drjobs.ae",
+   "url": "https://ae.jooble.org/jdp/-1872041422940408992",
+   "posted": "2026-12-13",
+   "desc": "...Position Summary The Cost Accountant Business Partner is responsible for delivering accurate costing profitability analysis budgeting forecasting and financial insights to support operational and strategic decision-making across the organization. The role acts as a key...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 59,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title matches your main titles",
+    "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -9997,13 +10744,41 @@
    "desc": "...Duties and Responsibilities 1\\. Assist in the maintenance of project files and project tracking records such as time reporting, financial... ...drug test result(s) Preferred Qualifications Knowledge of accounting principles Experience with Deltek Vision or other project...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 59,
    "category": "Possible Match",
    "matched": [],
    "missing": [],
    "reasons": [
     "Job title is loosely related to accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "97d28fe8c8bd",
+   "title": "Finance Manager",
+   "company": "Hays",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-4929486896958143696",
+   "posted": "2026-12-10",
+   "desc": "...A hands-on Finance Manager who partners directly with the Managing Director in a high-volume global travel technology business. The role provides strategic and operational financial leadership, ensuring robust governance, timely and accurate reporting, strong commercial...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 59,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
     "The job lists no specific skills",
     "Experience is not stated",
     "Dubai is about 30 km from Sharjah",
@@ -11003,6 +11778,38 @@
    "minYears": null
   },
   {
+   "id": "bbeba6438629",
+   "title": "Senior Specialist - Finance Solutions",
+   "company": "Fa Ewzx Saasfaprod1",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-6471832163124481851",
+   "posted": "2026-12-09",
+   "desc": "...The role works closely with Finance, Projects, Procurement, IT and business stakeholders to translate business requirements into Oracle Fusion PPM solutions, improve project financial governance, support integrations and reporting, and ensure stable day-to-day operations...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 56,
+   "category": "Possible Match",
+   "matched": [
+    "Purchase and supplier coordination"
+   ],
+   "missing": [
+    "Oracle"
+   ],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "1 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "7370c009ca52",
    "title": "[Hiring] Assistant Cost Accountant UAE",
    "company": "",
@@ -11076,7 +11883,7 @@
    "desc": "...Job Summary Currently recruiting for a Finance /Accounting Manager role within an international education company who own and operate schools located in Abu Dhabi. The Finance Manager is required to take charge of the finance function. The role reports to the Bursar but...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 55,
    "category": "Possible Match",
    "matched": [],
@@ -11100,7 +11907,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/7729383595883134186",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Project Delivery & Operations * Directs the delivery of all construction projects to achieve approved programmed milestones budget... ...direction to Project Directors and holds project leadership teams accountable for delivery against approved objectives. * Resolves cross-...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -11136,7 +11943,7 @@
    "desc": "...Synopsis The Global Account Manager (GAM), Travel Management Company (TMC) is responsible for leading Etihad’s commercial strategy, account development and growth across our global travel management partners. This role will manage and develop a defined global portfolio...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 55,
    "category": "Possible Match",
    "matched": [],
@@ -11193,6 +12000,34 @@
    "agency": false,
    "firstSeen": "2026-12-12",
    "isNew": false,
+   "score": 55,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "6e62fdd8086e",
+   "title": "Executive Admin Assistant - Finance",
+   "company": "Fa Ewzx Saasfaprod1",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/5303759808460404362",
+   "posted": "2026-12-11",
+   "desc": "Responsibilities encompass calendar management, meeting coordination, presentation preparation, correspondence handling, and facilitate effective communication across various Divisions/Units/Clusters within the organization. What you'll do Carry out administrative ...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
    "score": 55,
    "category": "Possible Match",
    "matched": [],
@@ -11277,6 +12112,34 @@
    "agency": false,
    "firstSeen": "2026-12-11",
    "isNew": false,
+   "score": 55,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "c3d48f0b12fd",
+   "title": "Senior Account Director",
+   "company": "Fa Evxv Saasfaprod1",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-5248828984091162421",
+   "posted": "2026-12-10",
+   "desc": "...We are seeking a highly skilled and experienced Senior Account Director to lead the development and execution of strategic communications plans within the technology and artificial intelligence (AI) sectors. The ideal candidate will have a proven track record in managing...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
    "score": 55,
    "category": "Possible Match",
    "matched": [],
@@ -11776,7 +12639,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/8755719970076667957",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...and providing recommendations and training. * Establishing safety procedures and protocols that take the workers' well-being into account. * Keeping abreast of advancements in engineering and production and sharing knowledge with co-workers. * Identifying...",
    "agency": false,
    "firstSeen": "2026-12-10",
@@ -11787,6 +12650,34 @@
    "missing": [],
    "reasons": [
     "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "6c8431cdc855",
+   "title": "Site Engineer: Inspect & Update Drawings for UAE Projects",
+   "company": "Skatch",
+   "location": "Ajman",
+   "city": "Ajman",
+   "salary": "",
+   "type": "",
+   "source": "jobleads.com",
+   "url": "https://ae.jooble.org/jdp/-2453420660543497645",
+   "posted": "2026-12-13",
+   "desc": "Skatch in the United Arab Emirates seeks a Civil Engineer for site inspection and supervision roles. You will conduct regular site visits, verify conditions against drawings, and prepare detailed inspection reports with observations and recommendations. You will review...",
+   "agency": false,
+   "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
     "The job lists no specific skills",
     "Experience is not stated",
     "Ajman is one of your selected cities",
@@ -11935,20 +12826,20 @@
    "minYears": null
   },
   {
-   "id": "6c8431cdc855",
-   "title": "Site Engineer: Inspect & Update Drawings for UAE Projects",
-   "company": "Skatch",
+   "id": "3d9643822b36",
+   "title": "Sales Coordinator",
+   "company": "Navafiz",
    "location": "Ajman",
    "city": "Ajman",
    "salary": "",
    "type": "",
-   "source": "jobleads.com",
-   "url": "https://ae.jooble.org/jdp/-2453420660543497645",
-   "posted": "2026-12-08",
-   "desc": "Skatch in the United Arab Emirates seeks a Civil Engineer for site inspection and supervision roles. You will conduct regular site visits, verify conditions against drawings, and prepare detailed inspection reports with observations and recommendations. You will review...",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3165808471875442395",
+   "posted": "2026-12-09",
+   "desc": "...conditions and potential growth areas,Enters data regularly about calls, quotes, etc. as well as handles regular reports.Confers with Accounts, Production, and sales teams relating to all internal SOPs, (standard operatingprocedures).Contacts customers and acts as a...",
    "agency": false,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
    "score": 54,
    "category": "Possible Match",
    "matched": [],
@@ -12624,7 +13515,7 @@
    "desc": "...well-being. Roles & Responsibilities: Site supervision: Accountable for safety, quality, and productivity during installation and... ...resolution of non-conformities with the customer (supported by the Project Manager as needed) Responsible for verifying the site...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 54,
    "category": "Possible Match",
    "matched": [],
@@ -12938,6 +13829,34 @@
    "minYears": null
   },
   {
+   "id": "3b299ba6b759",
+   "title": "Post-Sale Ops Coordinator & Front Desk Lead",
+   "company": "IdeaCrate Edutainment Company LLC",
+   "location": "Umm al-Quwain",
+   "city": "Umm Al Quwain",
+   "salary": "",
+   "type": "",
+   "source": "jobleads.com",
+   "url": "https://ae.jooble.org/jdp/-2633124417790150511",
+   "posted": "2026-12-13",
+   "desc": "...Quwain is seeking a Sales Executive / Front Desk to ensure smooth post-close handoffs, coordinate with Production, Logistics, QC, and Finance, and present a professional front desk presence. You will manage order details, greet visitors, handle calls, and keep customers...",
+   "agency": false,
+   "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 51,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Umm Al Quwain is about 45 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "4ca7cd3161bd",
    "title": "Project Manager",
    "company": "SailPoint",
@@ -13162,26 +14081,26 @@
    "minYears": null
   },
   {
-   "id": "3b299ba6b759",
-   "title": "Post-Sale Ops Coordinator & Front Desk Lead",
-   "company": "IdeaCrate Edutainment Company LLC",
+   "id": "0803c159c72e",
+   "title": "DOH / DHA Doctor Consultant Medicine- Oncology (Medical) in Umm Al-Quwain United Arab Emirates (UAE)",
+   "company": "Work Place Doctors",
    "location": "Umm al-Quwain",
    "city": "Umm Al Quwain",
-   "salary": "",
+   "salary": "AED70000 - 82035 per month",
    "type": "",
-   "source": "jobleads.com",
-   "url": "https://ae.jooble.org/jdp/-2633124417790150511",
-   "posted": "2026-12-08",
-   "desc": "...Quwain is seeking a Sales Executive / Front Desk to ensure smooth post-close handoffs, coordinate with Production, Logistics, QC, and Finance, and present a professional front desk presence. You will manage order details, greet visitors, handle calls, and keep customers...",
+   "source": "workplacedoctors.co.uk",
+   "url": "https://ae.jooble.org/jdp/3234047196372833688",
+   "posted": "2026-12-09",
+   "desc": "...on-call duties as per the duty schedule. You will supervise assistant and associate consultants plus support junior physicians and interns... ...countries other than the United Arab Emirates and Iranians account for another significant portion. Southeast Asians, including...",
    "agency": false,
-   "firstSeen": "2026-12-07",
+   "firstSeen": "2026-12-08",
    "isNew": false,
    "score": 51,
    "category": "Possible Match",
    "matched": [],
    "missing": [],
    "reasons": [
-    "Job title is outside accounting, but it is a senior-level title",
+    "Job title is outside accounting",
     "The job lists no specific skills",
     "Experience is not stated",
     "Umm Al Quwain is about 45 km from Sharjah",
@@ -13203,34 +14122,6 @@
    "desc": "...with South Asians constituting the largest of these groups. Arabs from countries other than the United Arab Emirates and Iranians account for another significant portion. Southeast Asians, including many Filipinos, have immigrated in increasing numbers to work in various...",
    "agency": false,
    "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 51,
-   "category": "Possible Match",
-   "matched": [],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting",
-    "The job lists no specific skills",
-    "Experience is not stated",
-    "Umm Al Quwain is about 45 km from Sharjah",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "0803c159c72e",
-   "title": "DOH / DHA Doctor Consultant Medicine- Oncology (Medical) in Umm Al-Quwain United Arab Emirates (UAE)",
-   "company": "Work Place Doctors",
-   "location": "Umm al-Quwain",
-   "city": "Umm Al Quwain",
-   "salary": "AED70000 - 82035 per month",
-   "type": "",
-   "source": "workplacedoctors.co.uk",
-   "url": "https://ae.jooble.org/jdp/3234047196372833688",
-   "posted": "2026-12-06",
-   "desc": "...on-call duties as per the duty schedule. You will supervise assistant and associate consultants plus support junior physicians and interns... ...countries other than the United Arab Emirates and Iranians account for another significant portion. Southeast Asians, including...",
-   "agency": false,
-   "firstSeen": "2026-12-08",
    "isNew": false,
    "score": 51,
    "category": "Possible Match",
@@ -13660,7 +14551,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/5469209111342130576",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...Lead end-of-period accounts finalization and ensure timely accurate financial reporting Prepare and analyze MIS reports to support business performance monitoring and strategic planning Develop and manage budgets track variances and provide actionable insights...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -13706,6 +14597,34 @@
    "reasons": [
     "Job title is outside accounting",
     "1 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "85aa59253257",
+   "title": "Assistant Front Office Manager",
+   "company": "Rosewood Hotel Group",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "careers.rosewoodhotelgroup.com",
+   "url": "https://ae.jooble.org/jdp/-3156082892285053772",
+   "posted": "2026-12-13",
+   "desc": "...delivering personalized experiences and seamless operations. As an Assistant Front Office Manager, you will report to the Front Office... ...with Housekeeping, Engineering, Reservations, Concierge, Finance, Transportation, and other departments to ensure seamless service...",
+   "agency": false,
+   "firstSeen": "2026-12-09",
+   "isNew": false,
+   "score": 47,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
     "No visa restriction found. Your visa is transferable"
@@ -13761,34 +14680,6 @@
    "missing": [],
    "reasons": [
     "Job title is outside accounting",
-    "The job lists no specific skills",
-    "Experience is not stated",
-    "Abu Dhabi is outside your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "85aa59253257",
-   "title": "Assistant Front Office Manager",
-   "company": "Rosewood Hotel Group",
-   "location": "Abu Dhabi",
-   "city": "Abu Dhabi",
-   "salary": "",
-   "type": "",
-   "source": "careers.rosewoodhotelgroup.com",
-   "url": "https://ae.jooble.org/jdp/-3156082892285053772",
-   "posted": "2026-12-11",
-   "desc": "...delivering personalized experiences and seamless operations. As an Assistant Front Office Manager, you will report to the Front Office... ...with Housekeeping, Engineering, Reservations, Concierge, Finance, Transportation, and other departments to ensure seamless service...",
-   "agency": false,
-   "firstSeen": "2026-12-09",
-   "isNew": false,
-   "score": 47,
-   "category": "Possible Match",
-   "matched": [],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting, but it is a senior-level title",
     "The job lists no specific skills",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
@@ -13866,7 +14757,7 @@
    "desc": "...the Transformation & Integration function. Job Specific Accountabilities Strategy & Execution • Support translation of ADNOC L&S'... ...management consulting, a globally recognised certification in project / programme management (e.g., PMP®, PRINCE2® Practitioner, or...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 47,
    "category": "Possible Match",
    "matched": [],
@@ -14676,7 +15567,7 @@
    "type": "",
    "source": "drjobs.ae",
    "url": "https://ae.jooble.org/jdp/4936311740007426794",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "desc": "...the sales of Core Product in assigned area or work. To build and maintain effective business relationship with customers. To assist in conducting promotional activities meetings and road shows in the assigned area to achieve the budgeted sales volumes. To ensure...",
    "agency": false,
    "firstSeen": "2026-12-07",
@@ -14692,6 +15583,36 @@
     "0 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "90996a416060",
+   "title": "Hospitality Finance Lead — Budget & Strategy",
+   "company": "Radisson Hotel Group",
+   "location": "Ajman",
+   "city": "Ajman",
+   "salary": "",
+   "type": "",
+   "source": "jobleads.com",
+   "url": "https://ae.jooble.org/jdp/6782430453951459394",
+   "posted": "2026-12-13",
+   "desc": "Radisson Hotel Group is seeking a Financial Accountant to support the Accounting Department in Ajman. The role focuses on proactive financial control, strategic collaboration with key partners, and delivering quality results while reflecting the brand values. The incumbent...",
+   "agency": false,
+   "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 45,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Ajman is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -14787,36 +15708,6 @@
    "minYears": null
   },
   {
-   "id": "90996a416060",
-   "title": "Hospitality Finance Lead — Budget & Strategy",
-   "company": "Radisson Hotel Group",
-   "location": "Ajman",
-   "city": "Ajman",
-   "salary": "",
-   "type": "",
-   "source": "jobleads.com",
-   "url": "https://ae.jooble.org/jdp/6782430453951459394",
-   "posted": "2026-12-08",
-   "desc": "Radisson Hotel Group is seeking a Financial Accountant to support the Accounting Department in Ajman. The role focuses on proactive financial control, strategic collaboration with key partners, and delivering quality results while reflecting the brand values. The incumbent...",
-   "agency": false,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 45,
-   "category": "Possible Match",
-   "matched": [],
-   "missing": [
-    "Budgeting and forecasting"
-   ],
-   "reasons": [
-    "Job title is loosely related to accounting, but it is a senior-level title",
-    "0 of 1 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Ajman is one of your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
    "id": "1416fc24223f",
    "title": "Finance Manager",
    "company": "XAD Technologies",
@@ -14842,6 +15733,36 @@
     "0 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "f7553cda99dd",
+   "title": "Finance Manager",
+   "company": "ACOUP",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/-6799180763985351643",
+   "posted": "2026-12-11",
+   "desc": "...We are looking for a commercially minded finance professional who understands the financial complexities of workforce-intensive businesses, including large-scale payroll commitments, client payment cycles, employee-related liabilities, working capital requirements and...",
+   "agency": false,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 42,
+   "category": "Low Match",
+   "matched": [],
+   "missing": [
+    "Payroll and WPS"
+   ],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -15008,7 +15929,7 @@
    "desc": "...IT Project Manager – Finance & HCM Location — Abu Dhabi, UAE Experience — 3–7 years Work Setting — Office-based Job Description Manage Finance and Human Capital technology projects across ERP, financial planning, HCM, payroll, and workforce...",
    "agency": true,
    "firstSeen": "2026-12-13",
-   "isNew": true,
+   "isNew": false,
    "score": 40,
    "category": "Low Match",
    "matched": [],
@@ -15377,6 +16298,37 @@
    "reasons": [
     "Job title is outside accounting",
     "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "f641b6b71655",
+   "title": "Spa Manager",
+   "company": "Horizon Talent UAE",
+   "location": "Ajman",
+   "city": "Ajman",
+   "salary": "",
+   "type": "",
+   "source": "recruitingcrmflow.online",
+   "url": "https://ae.jooble.org/jdp/7303842458391527256",
+   "posted": "2026-12-07",
+   "desc": "...Massage • Proven background in luxury hospitality settings with a focus on five star service standards • Basic knowledge of accounting principles to manage department budgets and payroll processing tasks What we offer • Salary range 27,000 - 38,000 • Part Time...",
+   "agency": true,
+   "firstSeen": "2026-12-14",
+   "isNew": true,
+   "score": 37,
+   "category": "Low Match",
+   "matched": [],
+   "missing": [
+    "Payroll and WPS",
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "0 of 2 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Ajman is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
