@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-20T04:29:23.773Z",
- "today": "2026-12-20",
+ "updated": "2026-12-21T04:50:29.099Z",
+ "today": "2026-12-21",
  "providers": [
   {
    "name": "Jooble",
    "ok": true,
    "error": "",
    "requests": 41,
-   "fetched": 1027,
-   "at": "2026-12-20T04:28:58.430Z",
+   "fetched": 947,
+   "at": "2026-12-21T04:50:10.306Z",
    "base": "https://ae.jooble.org/api"
   }
  ],
  "email": {
   "sent": false,
-  "reason": "Email failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials 46e09a7af769-8664d202636sm3858851a34.21 - gsmtp"
+  "reason": "Email failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d75a77b69052e-5606a68425csm52735601cf.25 - gsmtp"
  },
- "newToday": 28,
+ "newToday": 58,
  "jobs": [
   {
    "id": "feb54cce9966",
@@ -3104,7 +3104,7 @@
    "desc": "...We're looking for a detail-oriented and analytical ** Accounts Payable professional** to join our finance team in Abu Dhabi, United Arab Emirates. In this role, you'll be the backbone of our supplier payment operations, ensuring accuracy, efficiency, and strong financial...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 81,
    "category": "Excellent Match",
    "matched": [
@@ -3334,7 +3334,7 @@
    "desc": "...people who take real ownership of their work. As our next Senior Accountant, you’ll own the core of our finance operations across the... ...People and Culture • Tax compliance across our markets, including VAT submissions, e-invoicing requirements, and the documentation...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 80,
    "category": "Excellent Match",
    "matched": [
@@ -4652,6 +4652,36 @@
    "minYears": 5
   },
   {
+   "id": "381cf22b15f0",
+   "title": "Finance Officer Revenue",
+   "company": "flydubai",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "edarabia.com",
+   "url": "https://ae.jooble.org/jdp/-8681566290033252019",
+   "posted": "2026-12-21",
+   "desc": "Job Summary Responsible for accounting of revenue and reconciliation & settlement of accounts with travel agent and other airline partners. Key Accountabilities Responsible for ensuring that revenue is booked appropriately and recognised in line with the contracts...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 77,
+   "category": "Good Match",
+   "matched": [
+    "Bank reconciliation"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "39b5fb18961b",
    "title": "Accounts Supervisor Payable",
    "company": "",
@@ -4707,6 +4737,37 @@
    "reasons": [
     "Job title is loosely related to accounting, but it is a senior-level title",
     "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "d03b31a408ae",
+   "title": "Financial Accounting Lead",
+   "company": "Tamara",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "boards.greenhouse.io",
+   "url": "https://ae.jooble.org/jdp/189503311613432813",
+   "posted": "2026-12-17",
+   "desc": "...between product, ledger and financial control? As our Financial Accounting Lead, you will be the go-to owner for ledger mapping, product-... ...Design Pack (ledger mapping, Dr/Cr, account types, recognition, tax/ VAT implications). Translate product and engineering designs...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 77,
+   "category": "Good Match",
+   "matched": [
+    "UAE VAT",
+    "Journal and ledger entries"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "2 of 2 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Dubai is about 30 km from Sharjah",
     "No visa restriction found. Your visa is transferable"
@@ -6138,6 +6199,36 @@
    "minYears": null
   },
   {
+   "id": "3a3f04fea878",
+   "title": "ERP Implementation Consultant",
+   "company": "FirstBIT",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3864914886581821222",
+   "posted": "2026-12-09",
+   "desc": "...Requirements:Knowledge in accounting and financeExperience of 3 years or moreHigher education (finance accounting commerce IT)Should... ...entriesUnderstands business terminology of trading, distribution, construction and contracting will be a plus pointShould be capable of...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 74,
+   "category": "Good Match",
+   "matched": [
+    "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Asks for 3+ years. You are close at about 2 years",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": 3
+  },
+  {
    "id": "a4bfdd0daf95",
    "title": "Intern Accountant",
    "company": "Bestax Chartered Accountants",
@@ -6216,7 +6307,7 @@
    "desc": "...Position: General Accountant / Accounts Assistant Date Posted: December 19, 2026 Industry: Manufacturing / Trading Employment Type: Full Time Experience: Not Specified Qualification: Bachelor’s Degree or Diploma in Accounting, Finance, Commerce, or a...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 73,
    "category": "Good Match",
    "matched": [],
@@ -6282,6 +6373,36 @@
     "The job lists no specific skills",
     "Experience is not stated",
     "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "bbd0c8ea807c",
+   "title": "Finance Manager - Airline Direct Operating Costs",
+   "company": "Etihad Airways",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "jobsbylevel.com",
+   "url": "https://ae.jooble.org/jdp/7287851198230866271",
+   "posted": "2026-12-18",
+   "desc": "...and turn Direct Operating Cost management into an opportunity to identify discrepancies, eliminate leakages and unlock savings. The Finance manager within the Accounts Payable Team is the subject matter expert for entire DOC within the airline business. The main...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 73,
+   "category": "Good Match",
+   "matched": [
+    "Accounts payable"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -7839,6 +7960,36 @@
    "minYears": null
   },
   {
+   "id": "1489c32197cf",
+   "title": "Coordinator - Maternity & Childcare Services",
+   "company": "NMC",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-5350544737263627229",
+   "posted": "2026-12-16",
+   "desc": "...coordination between physicians, nursing teams, patient administration, finance, insurance, and other support departments while delivering... ...quality improvement projects and departmental audits. • Assist in achieving departmental KPIs and maternity program objectives...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Audit support"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "7dced51ba807",
    "title": "High-Rise Construction Surveyor",
    "company": "Al Marwan Group",
@@ -7930,6 +8081,97 @@
    "minYears": null
   },
   {
+   "id": "be5b21917764",
+   "title": "Civil inspector",
+   "company": "Parsons",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "joinrs.com",
+   "url": "https://ae.jooble.org/jdp/-6484280525143799520",
+   "posted": "2026-12-10",
+   "desc": "...Parsons extensive experience combined with your attention to detail and skill with financial reconciliations, including analysis of accounts receivable and unbilled aging reports, and analysis of reserves. At this level, the Inspectors document nonconformance and may...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Bank reconciliation",
+    "Accounts receivable"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "dc85a7c020d1",
+   "title": "Patient Admin Executive",
+   "company": "NMC",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-1243244004848428147",
+   "posted": "2026-12-10",
+   "desc": "...including consultations, treatments, and diagnostic tests. • Ensure that all charges are accurately recorded in the patient’s account, reflecting the correct services, dates, and codes. • Issue bills and invoices to patients for any outstanding balances, including...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Billing and invoicing"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "ed3d3c70ba71",
+   "title": "Procurement Manager",
+   "company": "XAD Technologies",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "manatal.com",
+   "url": "https://ae.jooble.org/jdp/4377001187882924370",
+   "posted": "2026-12-08",
+   "desc": "...Leadership & Performance Lead and develop the procurement team. Establish purchasing procedures, performance targets, and accountability. Monitor supplier performance, purchasing accuracy, cost savings, and delivery timelines. Train buyers in technical...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Purchase and supplier coordination"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "40ed64bfabf6",
    "title": "Night Auditor",
    "company": "",
@@ -7955,6 +8197,96 @@
     "1 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "835ca33a5a99",
+   "title": "Manager Outsourcing - Manpower",
+   "company": "XAD Technologies",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "manatal.com",
+   "url": "https://ae.jooble.org/jdp/6243690000202817179",
+   "posted": "2026-12-04",
+   "desc": "...candidate will be responsible for new business acquisition, strategic account management, workforce deployment, commercial performance, and... ...and operational results. Additional experience in construction, engineering, infrastructure, facilities management, or blue-collar...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "bd1e23891a8f",
+   "title": "Coordinator",
+   "company": "TÜV SÜD",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/3204276443234179592",
+   "posted": "2026-11-28",
+   "desc": "...issued Monitor outstanding customer balances and follow up on overdue payments Assist in preparing customer statements and accounts receivable reports What you need ~ Accounts receivable Job details Location: Sharjah, United Arab Emirates Education...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Accounts receivable"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "193ad1a4475a",
+   "title": "Senior Architect - Digital Delivery",
+   "company": "WSP",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/2812015992447589827",
+   "posted": "2026-11-26",
+   "desc": "...packages from design development through detailed design and construction documentation. Technical Architecture & Design Delivery... ...lessons learned across project teams. Demonstrate ownership, accountability and a collaborative approach to project delivery. ~...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 72,
+   "category": "Good Match",
+   "matched": [
+    "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -8415,6 +8747,37 @@
    "minYears": null
   },
   {
+   "id": "86351f079be1",
+   "title": "Project Control Manager",
+   "company": "Bronze Electromechanical Bros",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "edarabia.com",
+   "url": "https://ae.jooble.org/jdp/-1286464197370152053",
+   "posted": "2026-12-16",
+   "desc": "...We require someone with immediate availability to start a new project. Supervise the Planning and Costs of an international project... ...work for the revision and change of erroneous imputations in SAP accounting entries. Valuation and approval/rejection of Purchase...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 69,
+   "category": "Good Match",
+   "matched": [
+    "SAP",
+    "Purchase and supplier coordination"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "2 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "21a4ce611ebc",
    "title": "Director of Construction",
    "company": "White Star Contracting",
@@ -8463,6 +8826,36 @@
    "category": "Good Match",
    "matched": [
     "Project accounting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "f6910e0b2e41",
+   "title": "Project Director Event Production (m/f/d)",
+   "company": "BeWunder",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "gohiring.com",
+   "url": "https://ae.jooble.org/jdp/-6396268220767528143",
+   "posted": "2026-12-15",
+   "desc": "...Your mission The Project Director is responsible for driving the successful delivery of projects while actively contributing to... ...project managers, building a scalable structure that fosters accountability and innovation. Project Execution & Delivery Lead the...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 69,
+   "category": "Good Match",
+   "matched": [
+    "Construction or contracting"
    ],
    "missing": [],
    "reasons": [
@@ -9263,6 +9656,34 @@
    "minYears": null
   },
   {
+   "id": "a5d567db149c",
+   "title": "Account Executive",
+   "company": "",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "myworkdayjobs.com",
+   "url": "https://ae.jooble.org/jdp/4146499007977799673",
+   "posted": "2026-12-18",
+   "desc": "...About this role: The Account Executive is a field sales role responsible for client retention and growth. Account Executives build trust-based relationships with C-Level Executives and their teams. They understand the mission-critical priorities of their clients and...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 67,
+   "category": "Good Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is a related accounting role",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "ab101018bd3d",
    "title": "Account Executive",
    "company": "Gartner",
@@ -9276,7 +9697,7 @@
    "desc": "...About this role The Account Executive is a field sales role responsible for client retention and growth. Account Executives build trust-based relationships with C-Level Executives and their teams. They understand the mission-critical priorities of their clients and...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 67,
    "category": "Good Match",
    "matched": [],
@@ -9658,6 +10079,36 @@
    "category": "Good Match",
    "matched": [
     "Construction or contracting"
+   ],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "1 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "e37a874f39b6",
+   "title": "Project Director - Data Centres",
+   "company": "Turner & Townsend",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "smartrecruiters.com",
+   "url": "https://ae.jooble.org/jdp/-3119316645623506124",
+   "posted": "2026-12-15",
+   "desc": "...major global clients deliver ambitious and highly technical projects, in over 130 countries worldwide. Our team is dynamic, innovative... ..., and technical specialists; foster collaboration and accountability across all stakeholders Manage vendor relationships, procurement...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 65,
+   "category": "Good Match",
+   "matched": [
+    "Purchase and supplier coordination"
    ],
    "missing": [],
    "reasons": [
@@ -10261,36 +10712,6 @@
    "missing": [],
    "reasons": [
     "Job title is outside accounting",
-    "1 of 1 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Abu Dhabi is outside your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "df8bb6224d0e",
-   "title": "Construction Project Director - Infrastructure",
-   "company": "Parsons",
-   "location": "Abu Dhabi",
-   "city": "Abu Dhabi",
-   "salary": "",
-   "type": "",
-   "source": "joinrs.com",
-   "url": "https://ae.jooble.org/jdp/-5668272720337640826",
-   "posted": "2026-11-05",
-   "desc": "...with a strong focus on roads and utilities, within large-scale construction programs. The Project Director will oversee the full... ...business objectives Proven ability to drive performance, accountability, and team development in large organization Parsons equally...",
-   "agency": false,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 65,
-   "category": "Good Match",
-   "matched": [
-    "Construction or contracting"
-   ],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting, but it is a senior-level title",
     "1 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
@@ -12397,6 +12818,34 @@
    "minYears": null
   },
   {
+   "id": "c427adf4d6b8",
+   "title": "ACCOUNT SUPERVISOR",
+   "company": "",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-2394171856586003717",
+   "posted": "2026-12-14",
+   "desc": "Key Responsibilities: 1. Security Operations & Team Management Supervise security guards, supervisors, lady guards and lifeguards. Allocate duties, monitor staff performance and conduct regular site patrols. ...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 59,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "1b13c96bdab4",
    "title": "Finance Lead",
    "company": "Confidential",
@@ -13166,7 +13615,7 @@
    "desc": "...in the UAE. Overview: We're currently seeking a Senior Account Executive to join our newest office in Abu Dhabi. The Senior... ...day-to-day client counsel, project management and oversight of junior team members. SAEs are expected to develop a deep understanding...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 58,
    "category": "Possible Match",
    "matched": [],
@@ -13692,7 +14141,7 @@
    "desc": "...Job Summary The Department of Economics and Finance at the College of Business and Economics at the UAEU invites applications for teaching assistants position. Successful candidates will be requested to pursue their graduate studies (Master and Doctorate of Philosophy...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 55,
    "category": "Possible Match",
    "matched": [],
@@ -13744,11 +14193,39 @@
    "type": "",
    "source": "energyjobsearch.com",
    "url": "https://ae.jooble.org/jdp/-9198787168867579566",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "desc": "...Division Manager UAE Cluster __ Your role: In this role, you will have the opportunity to develop, implement, and manage the account strategy that is focused on share of wallet growth, profitability, and customer satisfaction. Each day, you will coordinate sales...",
    "agency": false,
    "firstSeen": "2026-12-18",
    "isNew": false,
+   "score": 55,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "fef7bc148c3f",
+   "title": "Senior Account Manager",
+   "company": "CAA Sports ME Limited",
+   "location": "Abu Dhabi",
+   "city": "Abu Dhabi",
+   "salary": "",
+   "type": "",
+   "source": "myworkdayjobs.com",
+   "url": "https://ae.jooble.org/jdp/-1183875644784631552",
+   "posted": "2026-12-18",
+   "desc": "...ambition, empowerment and entrepreneurialism. THE ROLE We have an exciting opportunity for a talented and experienced Senior Account Manager to join our award-winning global Brand Consulting team, servicing one of our flagship accounts in the UAE. The client is...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
    "score": 55,
    "category": "Possible Match",
    "matched": [],
@@ -14327,6 +14804,38 @@
    "minYears": null
   },
   {
+   "id": "248a442ca890",
+   "title": "Chief Engineer",
+   "company": "Marriott",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "marriott.com",
+   "url": "https://ae.jooble.org/jdp/-2344287275245140410",
+   "posted": "2026-11-27",
+   "desc": "...including maintaining the building, grounds and physical plant with particular attention towards safety, security and asset protection. Accountable for managing the budget, capital expenditure projects, preventative maintenance and energy conservation. Responsible for...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 55,
+   "category": "Possible Match",
+   "matched": [
+    "Construction or contracting"
+   ],
+   "missing": [
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "1 of 2 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "29edb5baefc9",
    "title": "Junior Sales Account Manager",
    "company": "Technogym Sweden",
@@ -14607,6 +15116,34 @@
    "minYears": null
   },
   {
+   "id": "0ed7d04ec17b",
+   "title": "Principal Urban Designer",
+   "company": "WSP",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/8945759605378691409",
+   "posted": "2026-12-20",
+   "desc": "...and project leadership for complex masterplanning and urban development projects across the UAE and wider Middle East. You will be accountable for design excellence, project delivery, client relationships, and the integration of multidisciplinary inputs. A critical aspect...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "d6008daaa84d",
    "title": "Regional Sales Manager , Public Sector - Dubai",
    "company": "Palo Alto Networks, Inc.",
@@ -14648,7 +15185,7 @@
    "desc": "...We are seeking a motivated and detail-oriented Social Media Assistant (ُEmirates Nationality) to join our Marketing and Communications Department. The successful candidate will be responsible for supporting the company’s social media operations, ensuring timely and professional...",
    "agency": false,
    "firstSeen": "2026-12-20",
-   "isNew": true,
+   "isNew": false,
    "score": 54,
    "category": "Possible Match",
    "matched": [],
@@ -14686,6 +15223,34 @@
     "The job lists no specific skills",
     "Experience is not stated",
     "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "615c9883fa84",
+   "title": "Quantity Surveyor",
+   "company": "Parsons Global Services, Ltd.",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "myworkdayjobs.com",
+   "url": "https://ae.jooble.org/jdp/-6085459906995276291",
+   "posted": "2026-12-17",
+   "desc": "...dayworks records. Coordinate with site engineers and inspectors to verify quantities and quality status before measurement. Final Account Support Prepare the Final Account, including all variations, claims, and adjustments. Prepare supporting schedules,...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -14806,6 +15371,34 @@
    "minYears": null
   },
   {
+   "id": "a959a48ba6ef",
+   "title": "Arada | Relationship Manager (Emiratization), Dubai",
+   "company": "Arada",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "myself.ae",
+   "url": "https://ae.jooble.org/jdp/679198308511093624",
+   "posted": "2026-12-15",
+   "desc": "...assigned portfolio, coordinating with Contracts, Sales Operations, Finance, and other relevant departments to ensure efficient processing... ...and interviews are completed independently and without assistance from generative AI tools. This ensures we understand your strengths...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "1b37a9b8e91d",
    "title": "Production Supervisor",
    "company": "DASCO INTERNATIONAL FOR METAL TANKS MANUFACTURING LLC",
@@ -14890,6 +15483,62 @@
    "minYears": null
   },
   {
+   "id": "6b7bd54bbe3f",
+   "title": "Fabricator",
+   "company": "ADEAREST",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "manatal.com",
+   "url": "https://ae.jooble.org/jdp/-4969097103228666288",
+   "posted": "2026-12-11",
+   "desc": "...approved fabrication drawings. Perform other related tasks as assigned by the immediate Supervisor/Manager. Accountabilities: Perform duties to the highest possible quality and standard. Qualifications: High School Diploma/...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "dfde3114e998",
+   "title": "Clinic Coordinator",
+   "company": "NMC",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-1567685615257456079",
+   "posted": "2026-12-10",
+   "desc": "...organization, follow-through and prioritization. • Problem-solving, teamwork and conflict resolution. • Accuracy, discretion, accountability and cultural sensitivity. License/Registration Not Applicable unless otherwise required by UAE regulatory...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "5c643bc84aff",
    "title": "Sales Representative مندوب مبيعات",
    "company": "Holistic Legacy Accounting (S.P.S. LLC)",
@@ -14941,6 +15590,62 @@
     "The job lists no specific skills",
     "Experience is not stated",
     "Ajman is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "3c52cf96ddc6",
+   "title": "Field Manager",
+   "company": "Pro Intelligence",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "getgulfjob.com",
+   "url": "https://ae.jooble.org/jdp/5339265620848070126",
+   "posted": "2026-12-09",
+   "desc": "...organizational and problem-solving skills. Ability to independently manage multiple projects and teams. Strong sense of ownership, accountability and integrity. Proactive and hands-on approach to operational management. Experience with market research platforms and...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "53a752804914",
+   "title": "Call Center Executive",
+   "company": "NMC",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-7162825695743542332",
+   "posted": "2026-12-09",
+   "desc": "...Key Accountabilities • Managing the Patient Experience Specific Responsibilities for this Role • Responsible for maintaining excellent telephone etiquette and professionalism while attending to the patient calls • Maintaining departmental KPI’s. • Liaising...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
@@ -15114,6 +15819,90 @@
    "minYears": null
   },
   {
+   "id": "ded8cd2ebfb5",
+   "title": "Systems Administrator",
+   "company": "Emirates Staffing Group",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "recruitingcrmflow.online",
+   "url": "https://ae.jooble.org/jdp/-2859731666157727245",
+   "posted": "2026-12-07",
+   "desc": "...data loss • Apply security patches and perform regular system updates to protect against evolving vulnerabilities • Manage user accounts and permissions according to established access control policies and procedures • Troubleshoot technical hardware and software...",
+   "agency": true,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "ea39c980d87b",
+   "title": "Hotel General Manager",
+   "company": "",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "recruitingcrmflow.online",
+   "url": "https://ae.jooble.org/jdp/6947637514414754097",
+   "posted": "2026-12-07",
+   "desc": "...across various operational and administrative functions • Advanced proficiency in hotel property management systems and financial accounting software platforms • In depth knowledge of current revenue management techniques and dynamic pricing strategies for hotels •...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "5c07a4a707cb",
+   "title": "Sales Manager - Hospitality",
+   "company": "Recruiting Talent UAE",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "recruitingcrmflow.online",
+   "url": "https://ae.jooble.org/jdp/6328952646850510888",
+   "posted": "2026-12-07",
+   "desc": "...career growth. This full-time role focuses on driving revenue growth by developing strategic partnerships and securing new business accounts for the establishment. It suits an ambitious sales professional with a deep understanding of hospitality market trends and high-...",
+   "agency": true,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "2694ad96fd90",
    "title": "BRANCH ADMIN",
    "company": "ALFAN EMIRATES",
@@ -15184,6 +15973,34 @@
    "agency": true,
    "firstSeen": "2026-12-07",
    "isNew": false,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "95381c562fc1",
+   "title": "Quality Manager",
+   "company": "Wood",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-8078103351833668001",
+   "posted": "2026-11-30",
+   "desc": "...responsible for a quality team. This will be referred to as “Organization” within the context of this Role profile. Key Accountabilities and Responsibilities: Management of all aspects of Quality across the breadth of their respective organization and the services...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
    "score": 54,
    "category": "Possible Match",
    "matched": [],
@@ -15506,6 +16323,34 @@
    "minYears": null
   },
   {
+   "id": "18eee195df2c",
+   "title": "FSTD Support Technical Assitant",
+   "company": "CAE Middle East",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "myworkdayjobs.com",
+   "url": "https://ae.jooble.org/jdp/7090281904484436220",
+   "posted": "2026-11-26",
+   "desc": "...PMT and DR records up to date and available at all times. Accountable to maintain, keep track, and request consumable items and tools... ...Pneumatic systems. ~ Able to provide On the Job Training to Junior Technicians. ~ Able to use test equipment efficiently, and safely...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "31218128414b",
    "title": "Finance Business Partner - Accounting + FP&A",
    "company": "MAVI",
@@ -15536,6 +16381,34 @@
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": 5
+  },
+  {
+   "id": "bce0d3ad4822",
+   "title": "Senior Technical Safety Engineer",
+   "company": "Wood",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/4178790859083998955",
+   "posted": "2026-11-19",
+   "desc": "...area of expertise or of a multi-disciplinary nature Key Accountabilities & Responsibilities: Executing Assigned Scopes of Work:... ...formulate results based on engineering standards, experience and constructive thinking Develops unique solutions for complex technical...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 54,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
   },
   {
    "id": "46ca0dec5020",
@@ -15579,62 +16452,6 @@
    "desc": "...well-being. Roles & Responsibilities: Site supervision: Accountable for safety, quality, and productivity during installation and... ...resolution of non-conformities with the customer (supported by the Project Manager as needed) Responsible for verifying the site...",
    "agency": false,
    "firstSeen": "2026-12-13",
-   "isNew": false,
-   "score": 54,
-   "category": "Possible Match",
-   "matched": [],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting",
-    "The job lists no specific skills",
-    "Experience is not stated",
-    "Sharjah is one of your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "7c6bffcab76c",
-   "title": "Nursing Unit Head - Delivery/Labour Room",
-   "company": "SKMCA",
-   "location": "Ajman",
-   "city": "Ajman",
-   "salary": "",
-   "type": "",
-   "source": "oracle.com",
-   "url": "https://ae.jooble.org/jdp/-3792639011445350049",
-   "posted": "2026-11-05",
-   "desc": "...preparedness, and continuous quality improvement programs. Foster a positive, collaborative work environment that encourages teamwork, accountability, and excellence in patient care. Nursing Degree (preferably MSc) Valid nursing license Minimum 10 yrs experience in...",
-   "agency": false,
-   "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 54,
-   "category": "Possible Match",
-   "matched": [],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting, but it is a senior-level title",
-    "The job lists no specific skills",
-    "Experience is not stated",
-    "Ajman is one of your selected cities",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "01532463deab",
-   "title": "Installation Engineer - Major Projects",
-   "company": "KONE Middle East UAE",
-   "location": "Sharjah",
-   "city": "Sharjah",
-   "salary": "",
-   "type": "",
-   "source": "myworkdayjobs.com",
-   "url": "https://ae.jooble.org/jdp/141955736753330017",
-   "posted": "2026-11-05",
-   "desc": "...-being. Roles & Responsibilities: Site supervision: • Accountable for safety, quality, and productivity during installation and... ...resolution of non-conformities with the customer (supported by the Project Manager as needed) • Responsible for verifying the site...",
-   "agency": false,
-   "firstSeen": "2026-12-07",
    "isNew": false,
    "score": 54,
    "category": "Possible Match",
@@ -15922,6 +16739,62 @@
    "minYears": null
   },
   {
+   "id": "81cf22e026e0",
+   "title": "Projects & Programme Directorate Manager",
+   "company": "GEMS Education",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "edarabia.com",
+   "url": "https://ae.jooble.org/jdp/-7799700726769112729",
+   "posted": "2026-12-21",
+   "desc": "...Job Summary The Project Manager overseas a number of various GEMS Strategic Projects, ranging from New Schools and Extensions to... ...projects in alignment with the GEMS strategic roadmap. Key Accountabilities Project Planning Define the scope of the project in collaboration...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 51,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "6e0275699d0c",
+   "title": "Sous Chef (Continental Cuisine) | VIP Family",
+   "company": "Apt Resources",
+   "location": "Umm al-Quwain",
+   "city": "Umm Al Quwain",
+   "salary": "",
+   "type": "",
+   "source": "workajobs.com",
+   "url": "https://ae.jooble.org/jdp/-5102026632623428578",
+   "posted": "2026-12-20",
+   "desc": "...Continental Cuisine (Hot & Cold) to join the private culinary team of a VIP Family in Abu Dhabi, UAE. The successful candidate will assist with daily meal preparation, cooking, and presentation of high-quality Continental dishes. The ideal applicant should be confident...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 51,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Umm Al Quwain is about 45 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "adb52b27071d",
    "title": "IT Infrastructure & Telephony Engineer",
    "company": "Twaddan LLC",
@@ -16075,6 +16948,62 @@
    "desc": "...with South Asians constituting the largest of these groups. Arabs from countries other than the United Arab Emirates and Iranians account for another significant portion. Southeast Asians, including many Filipinos, have immigrated in increasing numbers to work in various...",
    "agency": false,
    "firstSeen": "2026-12-07",
+   "isNew": false,
+   "score": 51,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Umm Al Quwain is about 45 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "39850ee838b1",
+   "title": "Project Sales Manager",
+   "company": "Harvard Logistics",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "edarabia.com",
+   "url": "https://ae.jooble.org/jdp/-9155707296040977322",
+   "posted": "2026-12-15",
+   "desc": "...Job Summary As Project Sales Manager, you will be responsible for driving sales activities and growth initiatives focused on project... ...are achieved. Develop relationship with C-Level in different accounts Add value during FEED/design stage of projects. Manage the...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 51,
+   "category": "Possible Match",
+   "matched": [],
+   "missing": [],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "The job lists no specific skills",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "5782e1f74908",
+   "title": "DOH / DHA Doctor Consultant Medicine- Palliative Care in Umm Al-Quwain United Arab Emirates (UAE)",
+   "company": "Work Place Doctors",
+   "location": "Umm al-Quwain",
+   "city": "Umm Al Quwain",
+   "salary": "AED70000 - 82035 per month",
+   "type": "",
+   "source": "workplacedoctors.co.uk",
+   "url": "https://ae.jooble.org/jdp/-4739525516883191059",
+   "posted": "2026-12-13",
+   "desc": "...on-call duties as per the duty schedule. You will supervise assistant and associate consultants plus support junior physicians and interns... ...countries other than the United Arab Emirates and Iranians account for another significant portion. Southeast Asians, including...",
+   "agency": false,
+   "firstSeen": "2026-12-09",
    "isNew": false,
    "score": 51,
    "category": "Possible Match",
@@ -16355,34 +17284,6 @@
    "desc": "...operation of the branch through effective administration and control. KEY RESPONSIBILITIES - Process customer requests including account opening, cheque books, debit cards, stop payments, signature changes, fixed deposits, and account maintenance. - Verify customer...",
    "agency": false,
    "firstSeen": "2026-12-07",
-   "isNew": false,
-   "score": 51,
-   "category": "Possible Match",
-   "matched": [],
-   "missing": [],
-   "reasons": [
-    "Job title is outside accounting",
-    "The job lists no specific skills",
-    "Experience is not stated",
-    "Umm Al Quwain is about 45 km from Sharjah",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "5782e1f74908",
-   "title": "DOH / DHA Doctor Consultant Medicine- Palliative Care in Umm Al-Quwain United Arab Emirates (UAE)",
-   "company": "Work Place Doctors",
-   "location": "Umm al-Quwain",
-   "city": "Umm Al Quwain",
-   "salary": "AED70000 - 82035 per month",
-   "type": "",
-   "source": "workplacedoctors.co.uk",
-   "url": "https://ae.jooble.org/jdp/-4739525516883191059",
-   "posted": "2026-11-29",
-   "desc": "...on-call duties as per the duty schedule. You will supervise assistant and associate consultants plus support junior physicians and interns... ...countries other than the United Arab Emirates and Iranians account for another significant portion. Southeast Asians, including...",
-   "agency": false,
-   "firstSeen": "2026-12-09",
    "isNew": false,
    "score": 51,
    "category": "Possible Match",
@@ -16790,7 +17691,7 @@
    "type": "",
    "source": "energyjobsearch.com",
    "url": "https://ae.jooble.org/jdp/-1833523166521203843",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "desc": "...efficient, while always putting safety first. About the Job: Assist the Compliance Advisor with the delivery of the company... ...the Board and delivering training/awareness programs Key Accountabilities Assist in the development and administration of the...",
    "agency": false,
    "firstSeen": "2026-12-18",
@@ -18055,6 +18956,36 @@
    "minYears": null
   },
   {
+   "id": "8de66e0c7ea6",
+   "title": "Senior ERP Finance Analyst",
+   "company": "American Hospital",
+   "location": "Dubai",
+   "city": "Dubai",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/1198405109029373395",
+   "posted": "2026-12-20",
+   "desc": "...continuous improvement of American Hospital Dubai’s Oracle Fusion ERP Finance ecosystem. Provides subject-matter expertise in financial... ...(e.g., AI-driven insights, smart suggestions, conversational/ assistive features) to enhance user experience and process efficiency...",
+   "agency": false,
+   "firstSeen": "2026-12-08",
+   "isNew": false,
+   "score": 42,
+   "category": "Low Match",
+   "matched": [],
+   "missing": [
+    "Oracle"
+   ],
+   "reasons": [
+    "Job title is loosely related to accounting, but it is a senior-level title",
+    "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Dubai is about 30 km from Sharjah",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
    "id": "6a7db2370ec2",
    "title": "Finance Manager",
    "company": "Confidential",
@@ -18074,36 +19005,6 @@
    "matched": [],
    "missing": [
     "IFRS"
-   ],
-   "reasons": [
-    "Job title is loosely related to accounting, but it is a senior-level title",
-    "0 of 1 skills or tools in the job are on your profile",
-    "Experience is not stated",
-    "Dubai is about 30 km from Sharjah",
-    "No visa restriction found. Your visa is transferable"
-   ],
-   "minYears": null
-  },
-  {
-   "id": "8de66e0c7ea6",
-   "title": "Senior ERP Finance Analyst",
-   "company": "American Hospital",
-   "location": "Dubai",
-   "city": "Dubai",
-   "salary": "",
-   "type": "",
-   "source": "oracle.com",
-   "url": "https://ae.jooble.org/jdp/1198405109029373395",
-   "posted": "2026-12-15",
-   "desc": "...continuous improvement of American Hospital Dubai’s Oracle Fusion ERP Finance ecosystem. Provides subject-matter expertise in financial... ...(e.g., AI-driven insights, smart suggestions, conversational/ assistive features) to enhance user experience and process efficiency...",
-   "agency": false,
-   "firstSeen": "2026-12-08",
-   "isNew": false,
-   "score": 42,
-   "category": "Low Match",
-   "matched": [],
-   "missing": [
-    "Oracle"
    ],
    "reasons": [
     "Job title is loosely related to accounting, but it is a senior-level title",
@@ -18706,6 +19607,66 @@
     "0 of 1 skills or tools in the job are on your profile",
     "Experience is not stated",
     "Abu Dhabi is outside your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "2b572ef8fc36",
+   "title": "Patient Admin Supervisor",
+   "company": "NMC",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "oracle.com",
+   "url": "https://ae.jooble.org/jdp/-5212445980100255023",
+   "posted": "2026-12-16",
+   "desc": "...Key Accountabilities Operational Management Managing Patient Experience Compliance with Regulations Staff Supervision and Training Budgeting and Financial Management Scheduling and Workflow Optimisation Patient Safety and Care Performance Metrics...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 37,
+   "category": "Low Match",
+   "matched": [],
+   "missing": [
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
+    "No visa restriction found. Your visa is transferable"
+   ],
+   "minYears": null
+  },
+  {
+   "id": "5ef2f48ba322",
+   "title": "Group Product Manager",
+   "company": "Air Arabia",
+   "location": "Sharjah",
+   "city": "Sharjah",
+   "salary": "",
+   "type": "",
+   "source": "tivrin.com",
+   "url": "https://ae.jooble.org/jdp/4526733532055907611",
+   "posted": "2026-12-08",
+   "desc": "...roadmaps, including long- and short-term plans, budgets and pricing for product introduction, launch and promotion. What you'll do Accountable for the success of delivery, owns the entire product backlog and delivery activities. This includes grooming development teams...",
+   "agency": false,
+   "firstSeen": "2026-12-21",
+   "isNew": true,
+   "score": 37,
+   "category": "Low Match",
+   "matched": [],
+   "missing": [
+    "Budgeting and forecasting"
+   ],
+   "reasons": [
+    "Job title is outside accounting, but it is a senior-level title",
+    "0 of 1 skills or tools in the job are on your profile",
+    "Experience is not stated",
+    "Sharjah is one of your selected cities",
     "No visa restriction found. Your visa is transferable"
    ],
    "minYears": null
